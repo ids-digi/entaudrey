@@ -1,29 +1,27 @@
 const data = {
-    "url": "your-url-here",
-    "slug": "Story slug",
-    "headline": "‘Like breathing’: A Bloomington teenager and her enduring voice ",
-    "title": "Buildout Template",
+    "url": "bloomington-singer-audrey-clampitt",
+    "slug": "Bloomington singer",
+    "headline": "‘Like breathing’: A Bloomington teenager and her enduring voice",
+    "title": "Bloomington singer",
     "pub_date": "November 30, 2026",
     "bylines": {
         "By": {
             "name": "Abby Whited",
-            "email": "todo@iu.edu",
-            "twitter": "TODO",
-            "pfp": "TODO",
-            "bio": "TODO"
+            "email": "abwhited@iu.edu",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/48729ed7-fdd9-4c4c-ab74-f5d381502df7.original.jpg",
+            "bio": "Abby has worked at the IDS since 2024 and currently serves as an arts editor."
         },
         "Photos by": {
             "name": "Emerson Elledge",
-            "email": "todo@iu.edu",
-            "twitter": "TODO",
-            "pfp": "TODO",
-            "bio": "TODO"
+            "email": "eelledge@iu.edu",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/db1f07e5-bd05-46b2-8082-4d568726b42c.original.jpg",
+            "bio": "Emerson Elledge has worked for the IDS since 2024 as a writer and photographer."
         },
         "Design and development by": {
             "name": "Lillie Donato",
             "email": "mdonato@iu.edu",
-            "pfp": "TODO",
-            "bio": "TODO"
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/892b8a83-4320-4435-804c-6eff0e6903eb.original.jpg",
+            "bio": "Lillie has worked at the IDS since 2026 and currently serves as the managing editor of digital."
         }
     }
 }
