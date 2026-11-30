@@ -1,33 +1,29 @@
 const data = {
     "url": "your-url-here",
     "slug": "Story slug",
-    "headline": "This is the headline",
+    "headline": "‘Like breathing’: A Bloomington teenager and her enduring voice ",
     "title": "Buildout Template",
-    "pub_date": "{insert your date in metadata.json}",
+    "pub_date": "November 30, 2026",
     "bylines": {
         "By": {
-            "name": "Cate Charron",
-            "email": "catchar@iu.edu",
-            "twitter": "catcharron",
-            "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
-            "bio": "Cate has worked at the IDS since 2019 as a reporter and designer."
+            "name": "Abby Whited",
+            "email": "todo@iu.edu",
+            "twitter": "TODO",
+            "pfp": "TODO",
+            "bio": "TODO"
         },
         "Photos by": {
-            "name": "Izzy Myszak",
-            "email": "izzymyszak@iu.edu",
-            "twitter": "izzymyszak"
+            "name": "Emerson Elledge",
+            "email": "todo@iu.edu",
+            "twitter": "TODO",
+            "pfp": "TODO",
+            "bio": "TODO"
         },
         "Design and development by": {
-            "name": "Carson TerBush",
-            "email": "cterbush@iu.edu",
-            "twitter": "carsonology",
-            "pfp": "https://pbs.twimg.com/profile_images/1477852735278129152/vk-AiTE6_400x400.jpg",
-            "bio": "Carson has worked at the IDS since 2019 as a reporter and designer."
-        },
-        "Graphics by": {
-            "name": "Vivek Rao",
-            "email": "vivrao@iu.edu",
-            "twitter": "vivrao"
+            "name": "Lillie Donato",
+            "email": "mdonato@iu.edu",
+            "pfp": "TODO",
+            "bio": "TODO"
         }
     }
 }
