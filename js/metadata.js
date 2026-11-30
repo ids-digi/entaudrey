@@ -15,7 +15,7 @@ const data = {
             "name": "Emerson Elledge",
             "email": "eelledge@iu.edu",
             "pfp": "https://s3.amazonaws.com/snwceomedia/ids/db1f07e5-bd05-46b2-8082-4d568726b42c.original.jpg",
-            "bio": "Emerson Elledge has worked for the IDS since 2024 as a writer and photographer."
+            "bio": "Emerson Elledge has worked for the IDS since 2024 as a writer and photographer and is a managing editor of content."
         },
         "Design and development by": {
             "name": "Lillie Donato",
